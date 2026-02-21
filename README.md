@@ -125,14 +125,6 @@ If this script helped you, registering through the links below supports this pro
 
 ---
 
-## 🙏 致谢 · Credits
-
-本项目基于 [adsorgcn/vpscheck](https://github.com/adsorgcn/vpscheck) 进行深度定制与扩展。
-
-This project is deeply customized and extended from [adsorgcn/vpscheck](https://github.com/adsorgcn/vpscheck).
-
----
-
 ## 📄 License
 
 MIT License © 2025 [RyanTryor](https://github.com/ryantryor)
